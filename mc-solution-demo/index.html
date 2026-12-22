@@ -468,7 +468,7 @@ function renderSections(){
 }
 function seeAll(key){
   const map={deals:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 4 14 11 14 10 22 20 10 13 10"/></svg> Flash Deals',new:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"/></svg> New Arrivals',gaming:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><line x1="7" y1="11" x2="7" y2="15"/><line x1="5" y1="13" x2="9" y2="13"/><circle cx="16" cy="11.5" r="0.5" fill="currentColor"/><circle cx="18.5" cy="14" r="0.5" fill="currentColor"/></svg> Gaming',apple:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="11" rx="1"/><path d="M2 19h20l-1.5-3h-17z"/></svg> Apple',under1:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41L11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.83z"/><circle cx="7.5" cy="7.5" r="0.5" fill="currentColor"/></svg> Under ৳1 Lakh',premium:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26"/></svg> Premium',recent:'<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> Recently Viewed'};
-  window._section=key;$('allTitle').textContent=map[key]||'All Products';shown=24;renderGrid();
+  window._section=key;$('allTitle').innerHTML=map[key]||'All Products';shown=24;renderGrid();
   const _hv=$('view-home');_hv.scrollTo({top:$('allTitle').offsetTop-70,behavior:'smooth'});
 }
 function filtered(){
